@@ -28,7 +28,7 @@ const DISTRICTS = [
   ['10', 'sant-marti', 'santMarti', ['sm-cult-1', 'sm-views1-1', 'sm-cult-6']],
   ['05', 'sarria-sant-gervasi', 'sarriaSantGervasi', ['sg-gaudi1-3', 'sg-cult1-5', 'sg-views1-5']],
   ['04', 'les-corts', 'lesCorts', ['lc-gaudi1-1', 'lc-culture1-3', 'lc-hidden2-3']],
-  ['07', 'horta-guinardo', 'hortaGuinardo', ['hg-cult2-3', 'hg-views2-2', 'hg-cult1-1']],
+  ['07', 'horta-guinardo', 'hortaGuinardo', ['hg-cult2-4', 'hg-views2-2', 'hg-cult1-1']],
   ['09', 'sant-andreu', 'santAndreu', ['sandreu-hidden1-3', 'sandreu-hidden1-2', 'sandreu-culture2-1']],
   ['08', 'nou-barris', 'nouBarris', ['nb-views1-3', 'nb-culture1-3', 'nb-views1-1']],
 ];
