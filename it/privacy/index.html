@@ -80,13 +80,13 @@
 </div>
 
 <h1>Informativa sulla privacy</h1>
-<p class="sub">Barcelona Walks &amp; Quests — ultimo aggiornamento: 18 settembre 2026</p>
+<p class="sub">Barcelona Walks &amp; Quests — ultimo aggiornamento: 22 dicembre 2026</p>
 <p class="sub" style="font-style:italic">Questa traduzione è fornita solo per comodità. In caso di discrepanza, prevale la versione in inglese.</p>
 
 <p>Questa informativa spiega cosa fa l'app Barcelona Walks &amp; Quests con i tuoi dati. È scritta per essere letta, non per essere sopportata. Se qualcosa non è chiaro, scrivici e te lo spiegheremo con parole semplici.</p>
 
 <div class="card info">
-  <p><strong>La versione breve.</strong> L'app non contiene pubblicità, segnalazioni di crash né tracciamento di terze parti. Registriamo però eventi d'uso anonimi — quali quest e tappe apri, completi o abbandoni — collegati al tuo identificativo di account anonimo, per capire dove le persone si bloccano e migliorare l'app; questi eventi non contengono posizione né nulla su chi sei. La tua posizione è usata sul dispositivo per registrarti a una tappa e non viene mai salvata né inviata a noi. Le uniche cose che conserviamo su di te sono le tappe visitate, questi eventi d'uso e — se scegli di creare un account — il tuo indirizzo email. Puoi cancellare tutto dall'app.</p>
+  <p><strong>La versione breve.</strong> L'app non contiene pubblicità, segnalazioni di crash né tracciamento di terze parti. Registriamo eventi d'uso: quando inizi una quest, fai il check-in a una tappa, finisci una quest o sblocchi una tappa bonus. Sono collegati al tuo identificativo di account, che è anonimo a meno che tu non aggiunga un'email, e non contengono coordinate. Ci servono per capire dove le persone si bloccano e migliorare l'app. La tua posizione è usata sul dispositivo per registrarti a una tappa e non viene mai salvata né inviata a noi. Le uniche cose che conserviamo su di te sono le tappe visitate, questi eventi d'uso e — se scegli di creare un account — il tuo indirizzo email. Puoi cancellare tutto dall'app.</p>
 </div>
 
 <h2>Chi è responsabile</h2>
@@ -115,7 +115,7 @@
       <td>Esecuzione di un contratto</td>
     </tr>
     <tr>
-      <td>Eventi d'uso anonimi — quali quest e tappe apri, completi o abbandoni</td>
+      <td>Eventi d'uso — quando inizi una quest, fai il check-in a una tappa, finisci una quest o sblocchi una tappa bonus — collegati al tuo identificativo di account</td>
       <td>Per capire dove le persone si bloccano o si fermano, così da correggere problemi e migliorare l'app</td>
       <td>Legittimo interesse (art. 6(1)(f) GDPR) — gestire e migliorare l'app che stai usando</td>
     </tr>
@@ -132,15 +132,13 @@
   </tbody>
 </table>
 
-<p>Questo è l'elenco completo. Non raccogliamo il tuo nome, le tue foto, i tuoi contatti, l'identificatore pubblicitario del tuo dispositivo, né alcun profilo pubblicitario o di marketing, e non ti tracciamo mai su altre app o siti web.</p>
+<p>A parte i dati di acquisto descritti più sotto, questo è l'elenco completo. Non raccogliamo il tuo nome, le tue foto, i tuoi contatti, l'identificatore pubblicitario del tuo dispositivo, né alcun profilo pubblicitario o di marketing, e non ti tracciamo mai su altre app o siti web.</p>
 
 <h2>La tua posizione</h2>
 
 <p>L'app chiede l'accesso alla posizione <strong>mentre la stai usando</strong>. Non chiede mai la posizione in background e non può vedere dove sei quando l'app è chiusa.</p>
 
-<p>Le tue coordinate sono usate sul dispositivo, in memoria, per due cose: capire se sei abbastanza vicino a una tappa per fare il check-in e orientare la bussola dell'app. <strong>Le tue coordinate non vengono mai salvate né inviate a noi.</strong> Quando fai il check-in, l'unica cosa registrata è l'identificativo della tappa — per esempio <code>roman-1</code> — non dove ti trovavi, né quando sei passato altrove.</p>
-
-<p>Non costruiamo una cronologia dei percorsi, non tracciamo i tuoi spostamenti tra le tappe e non abbiamo modo di ricostruire dove hai camminato.</p>
+<p>Le tue coordinate sono usate sul dispositivo, in memoria, per due cose: capire se sei abbastanza vicino a una tappa per fare il check-in e orientare la bussola dell'app. <strong>Le tue coordinate non vengono mai salvate né inviate a noi.</strong> Quando fai il check-in, registriamo l'identificativo della tappa (per esempio <code>roman-1</code>) e la data e l'ora del check-in. Non registriamo dove ti trovavi né i tuoi spostamenti tra le tappe. I check-in stessi mostrano però quali tappe hai visitato e in che ordine.</p>
 
 <h2>Mappe</h2>
 
@@ -155,9 +153,10 @@
 <h2>Chi altro vede i tuoi dati</h2>
 
 <ul>
-  <li><strong>Supabase</strong> — ospita il database e il sistema di accesso che memorizzano il tuo identificativo di account, le tappe visitate e la tua email, per nostro conto, come responsabile del trattamento.</li>
+  <li><strong>Supabase</strong> — ospita il database e il sistema di accesso che memorizzano il tuo identificativo di account, le tappe visitate, i tuoi eventi d'uso e la tua email, per nostro conto, come responsabile del trattamento.</li>
   <li><strong>Mapbox</strong> — fornisce i dati delle mappe, come descritto sopra.</li>
   <li><strong>Apple e Google</strong> — gli store che distribuiscono l'app e gestiscono gli acquisti (Apple su iOS, Google Play su Android).</li>
+  <li><strong>RevenueCat</strong> — verifica e ripristina i tuoi acquisti per nostro conto. Riceve il tuo identificativo di account e i tuoi dati di acquisto dallo store, mai i dati della tua carta.</li>
   <li><strong>Resend</strong> — recapita le email di accesso e conferma che ti inviamo.</li>
 </ul>
 
@@ -169,12 +168,12 @@
 
 <h2>Per quanto tempo li conserviamo</h2>
 
-<p>I tuoi progressi e il tuo account sono conservati finché usi l'app, così da non perderli. Se elimini il tuo account, tutto ciò che vi è associato viene cancellato subito — vedi sotto. Se cancelli solo l'app senza eliminare l'account, il record anonimo può restare sui nostri server; scrivici e lo rimuoveremo.</p>
+<p>I tuoi progressi e il tuo account sono conservati finché usi l'app, così da non perderli. Se elimini il tuo account, tutto ciò che vi è associato viene cancellato subito — vedi sotto. Se cancelli solo l'app senza eliminare l'account, il record anonimo può restare sui nostri server; scrivici e lo rimuoveremo. Gli eventi d'uso vengono eliminati automaticamente quando hanno più di 12 mesi (la pulizia avviene ogni settimana).</p>
 
 <h2>Cancellare tutto</h2>
 
 <div class="card">
-  <p>Puoi eliminare il tuo account e tutti i dati associati dall'app, nella schermata del profilo. Questo rimuove il tuo account, la tua email se ne avevi collegata una, e tutta la cronologia dei progressi dai nostri server, e cancella i progressi salvati sul dispositivo. È immediato e non reversibile.</p>
+  <p>Puoi eliminare il tuo account e tutti i dati associati dall'app, nella schermata del profilo. Questo rimuove il tuo account, la tua email se ne avevi collegata una, tutta la cronologia dei progressi e i tuoi eventi d'uso dai nostri server, e cancella i progressi salvati sul dispositivo. È immediato e non reversibile.</p>
   <p>Gli acquisti sono conservati dallo store sul tuo account dello store (il tuo Apple ID o il tuo account Google), non da noi, quindi eliminare il tuo account non li annulla — puoi ripristinarli più tardi con «Ripristina acquisti».</p>
 </div>
 

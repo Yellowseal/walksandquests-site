@@ -80,13 +80,13 @@
 </div>
 
 <h1>Politique de confidentialité</h1>
-<p class="sub">Barcelona Walks &amp; Quests — dernière mise à jour : 18 septembre 2026</p>
+<p class="sub">Barcelona Walks &amp; Quests — dernière mise à jour : 22 décembre 2026</p>
 <p class="sub" style="font-style:italic">Cette traduction est fournie à titre de commodité. En cas de divergence, la version anglaise fait foi.</p>
 
 <p>Cette politique explique ce que l'app Barcelona Walks &amp; Quests fait de vos données. Elle est écrite pour être lue, pas pour être subie. Si quelque chose n'est pas clair, écrivez-nous et nous vous l'expliquerons simplement.</p>
 
 <div class="card info">
-  <p><strong>La version courte.</strong> L'app ne contient aucune publicité, aucun rapport de plantage et aucun pistage tiers. Nous enregistrons en revanche des événements d'usage anonymes — quelles quêtes et étapes vous ouvrez, terminez ou abandonnez — rattachés à votre identifiant de compte anonyme, afin de voir où les gens bloquent et d'améliorer l'app ; ces événements ne contiennent aucune position ni rien sur qui vous êtes. Votre position est utilisée sur votre appareil pour vous enregistrer à une étape et n'est jamais stockée ni envoyée. Les seules choses que nous conservons à votre sujet sont les étapes visitées, ces événements d'usage et — si vous choisissez de créer un compte — votre adresse e-mail. Vous pouvez tout supprimer depuis l'app.</p>
+  <p><strong>La version courte.</strong> L'app ne contient aucune publicité, aucun rapport de plantage et aucun pistage tiers. Nous enregistrons des événements d'usage : quand vous commencez une quête, vous enregistrez à une étape, terminez une quête ou débloquez une étape bonus. Ils sont rattachés à votre identifiant de compte, qui est anonyme sauf si vous ajoutez un e-mail, et ne contiennent aucune coordonnée. Ils nous servent à voir où les gens bloquent et à améliorer l'app. Votre position est utilisée sur votre appareil pour vous enregistrer à une étape et n'est jamais stockée ni envoyée. Les seules choses que nous conservons à votre sujet sont les étapes visitées, ces événements d'usage et — si vous choisissez de créer un compte — votre adresse e-mail. Vous pouvez tout supprimer depuis l'app.</p>
 </div>
 
 <h2>Qui est responsable</h2>
@@ -115,7 +115,7 @@
       <td>Exécution d'un contrat</td>
     </tr>
     <tr>
-      <td>Événements d'usage anonymes — quelles quêtes et étapes vous ouvrez, terminez ou abandonnez</td>
+      <td>Événements d'usage — quand vous commencez une quête, vous enregistrez à une étape, terminez une quête ou débloquez une étape bonus — rattachés à votre identifiant de compte</td>
       <td>Pour comprendre où les gens bloquent ou s'arrêtent, afin de corriger les problèmes et d'améliorer l'app</td>
       <td>Intérêt légitime (art. 6(1)(f) RGPD) — faire fonctionner et améliorer l'app que vous utilisez</td>
     </tr>
@@ -132,15 +132,13 @@
   </tbody>
 </table>
 
-<p>C'est la liste complète. Nous ne collectons pas votre nom, vos photos, vos contacts, l'identifiant publicitaire de votre appareil, ni aucun profil publicitaire ou marketing, et nous ne vous suivons jamais à travers d'autres apps ou sites web.</p>
+<p>Hormis les données d'achat décrites plus bas, c'est la liste complète. Nous ne collectons pas votre nom, vos photos, vos contacts, l'identifiant publicitaire de votre appareil, ni aucun profil publicitaire ou marketing, et nous ne vous suivons jamais à travers d'autres apps ou sites web.</p>
 
 <h2>Votre position</h2>
 
 <p>L'app demande l'accès à la position <strong>pendant que vous l'utilisez</strong>. Elle ne demande jamais la position en arrière-plan et ne peut pas voir où vous êtes quand l'app est fermée.</p>
 
-<p>Vos coordonnées sont utilisées sur votre appareil, en mémoire, pour deux choses : déterminer si vous êtes assez proche d'une étape pour vous enregistrer, et orienter la boussole de l'app. <strong>Vos coordonnées ne sont jamais enregistrées ni envoyées.</strong> Lors du pointage, la seule chose enregistrée est l'identifiant de l'étape — par exemple <code>roman-1</code> — et non l'endroit où vous vous trouviez, ni le moment où vous êtes passé ailleurs.</p>
-
-<p>Nous ne constituons pas d'historique d'itinéraire, nous ne suivons pas vos déplacements entre les étapes et nous n'avons aucun moyen de reconstituer où vous avez marché.</p>
+<p>Vos coordonnées sont utilisées sur votre appareil, en mémoire, pour deux choses : déterminer si vous êtes assez proche d'une étape pour vous enregistrer, et orienter la boussole de l'app. <strong>Vos coordonnées ne sont jamais enregistrées ni envoyées.</strong> Lors du pointage, nous enregistrons l'identifiant de l'étape (par exemple <code>roman-1</code>) et la date et l'heure du pointage. Nous n'enregistrons ni l'endroit où vous vous trouviez, ni vos déplacements entre les étapes. Les pointages eux-mêmes montrent toutefois quelles étapes vous avez visitées et dans quel ordre.</p>
 
 <h2>Cartes</h2>
 
@@ -155,9 +153,10 @@
 <h2>Qui d'autre voit vos données</h2>
 
 <ul>
-  <li><strong>Supabase</strong> — héberge la base de données et le système de connexion qui stockent votre identifiant de compte, vos étapes visitées et votre e-mail, pour notre compte, en tant que sous-traitant.</li>
+  <li><strong>Supabase</strong> — héberge la base de données et le système de connexion qui stockent votre identifiant de compte, vos étapes visitées, vos événements d'usage et votre e-mail, pour notre compte, en tant que sous-traitant.</li>
   <li><strong>Mapbox</strong> — fournit les données cartographiques, comme décrit ci-dessus.</li>
   <li><strong>Apple et Google</strong> — les boutiques d'apps qui distribuent l'app et traitent les achats (Apple sur iOS, Google Play sur Android).</li>
+  <li><strong>RevenueCat</strong> — vérifie et restaure vos achats pour notre compte. Il reçoit votre identifiant de compte et vos données d'achat provenant de la boutique d'apps, jamais les données de votre carte.</li>
   <li><strong>Resend</strong> — délivre les e-mails de connexion et de confirmation que nous vous envoyons.</li>
 </ul>
 
@@ -169,12 +168,12 @@
 
 <h2>Combien de temps nous les conservons</h2>
 
-<p>Votre progression et votre compte sont conservés tant que vous utilisez l'app, afin de ne pas les perdre. Si vous supprimez votre compte, tout ce qui s'y rattache est supprimé immédiatement — voir ci-dessous. Si vous supprimez seulement l'app sans supprimer votre compte, l'enregistrement anonyme peut subsister sur nos serveurs ; écrivez-nous et nous le supprimerons.</p>
+<p>Votre progression et votre compte sont conservés tant que vous utilisez l'app, afin de ne pas les perdre. Si vous supprimez votre compte, tout ce qui s'y rattache est supprimé immédiatement — voir ci-dessous. Si vous supprimez seulement l'app sans supprimer votre compte, l'enregistrement anonyme peut subsister sur nos serveurs ; écrivez-nous et nous le supprimerons. Les événements d'usage sont supprimés automatiquement lorsqu'ils ont plus de 12 mois (le nettoyage a lieu chaque semaine).</p>
 
 <h2>Tout supprimer</h2>
 
 <div class="card">
-  <p>Vous pouvez supprimer votre compte et toutes les données associées depuis l'app, dans l'écran de profil. Cela supprime votre compte, votre e-mail si vous en aviez relié un, et tout votre historique de progression de nos serveurs, et efface la progression enregistrée sur votre appareil. C'est immédiat et irréversible.</p>
+  <p>Vous pouvez supprimer votre compte et toutes les données associées depuis l'app, dans l'écran de profil. Cela supprime votre compte, votre e-mail si vous en aviez relié un, tout votre historique de progression et vos événements d'usage de nos serveurs, et efface la progression enregistrée sur votre appareil. C'est immédiat et irréversible.</p>
   <p>Les achats sont conservés par la boutique d'apps sur votre compte de la boutique (votre Apple ID ou votre compte Google), pas par nous, donc supprimer votre compte ne les annule pas — vous pouvez les restaurer plus tard avec «Restaurer les achats».</p>
 </div>
 

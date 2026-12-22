@@ -80,13 +80,13 @@
 </div>
 
 <h1>Datenschutzerklärung</h1>
-<p class="sub">Barcelona Walks &amp; Quests — zuletzt aktualisiert am 18. September 2026</p>
+<p class="sub">Barcelona Walks &amp; Quests — zuletzt aktualisiert am 22. Dezember 2026</p>
 <p class="sub" style="font-style:italic">Diese Übersetzung dient nur der Bequemlichkeit. Bei Abweichungen ist die englische Fassung maßgeblich.</p>
 
 <p>Diese Erklärung beschreibt, was die App Barcelona Walks &amp; Quests mit deinen Daten macht. Sie ist zum Lesen geschrieben, nicht zum Überstehen. Wenn etwas unklar ist, schreib uns, und wir erklären es dir in einfachen Worten.</p>
 
 <div class="card info">
-  <p><strong>Die Kurzfassung.</strong> Die App enthält keine Werbung, keine Absturzberichte und kein Tracking durch Dritte. Wir zeichnen allerdings anonyme Nutzungsereignisse auf – welche Quests und Stationen du öffnest, abschließt oder abbrichst – verknüpft mit deiner anonymen Konto-Kennung, um zu sehen, wo Menschen hängen bleiben, und die App zu verbessern; diese Ereignisse enthalten keinen Standort und nichts darüber, wer du bist. Dein Standort wird auf deinem Gerät verwendet, um dich an einer Station einzuchecken, und wird nie gespeichert oder an uns gesendet. Das Einzige, was wir über dich behalten, sind die besuchten Stationen, diese Nutzungsereignisse und – falls du ein Konto erstellst – deine E-Mail-Adresse. Du kannst alles davon in der App löschen.</p>
+  <p><strong>Die Kurzfassung.</strong> Die App enthält keine Werbung, keine Absturzberichte und kein Tracking durch Dritte. Wir zeichnen Nutzungsereignisse auf: wann du eine Quest beginnst, an einer Station eincheckst, eine Quest abschließt oder eine Bonus-Station freischaltest. Sie sind mit deiner Konto-Kennung verknüpft, die anonym ist, solange du keine E-Mail hinzufügst, und enthalten keine Koordinaten. Wir nutzen sie, um zu sehen, wo Menschen hängen bleiben, und um die App zu verbessern. Dein Standort wird auf deinem Gerät verwendet, um dich an einer Station einzuchecken, und wird nie gespeichert oder an uns gesendet. Das Einzige, was wir über dich behalten, sind die besuchten Stationen, diese Nutzungsereignisse und – falls du ein Konto erstellst – deine E-Mail-Adresse. Du kannst alles davon in der App löschen.</p>
 </div>
 
 <h2>Wer verantwortlich ist</h2>
@@ -115,7 +115,7 @@
       <td>Vertragserfüllung</td>
     </tr>
     <tr>
-      <td>Anonyme Nutzungsereignisse – welche Quests und Stationen du öffnest, abschließt oder abbrichst</td>
+      <td>Nutzungsereignisse – wann du eine Quest beginnst, an einer Station eincheckst, eine Quest abschließt oder eine Bonus-Station freischaltest – verknüpft mit deiner Konto-Kennung</td>
       <td>Um zu verstehen, wo Menschen hängen bleiben oder aufhören, und so Probleme zu beheben und die App zu verbessern</td>
       <td>Berechtigtes Interesse (Art. 6(1)(f) DSGVO) – Betrieb und Verbesserung der App, die du nutzt</td>
     </tr>
@@ -132,15 +132,13 @@
   </tbody>
 </table>
 
-<p>Das ist die vollständige Liste. Wir erheben nicht deinen Namen, deine Fotos, deine Kontakte, die Werbe-Kennung deines Geräts oder irgendein Werbe- oder Marketingprofil, und wir verfolgen dich niemals über andere Apps oder Websites hinweg.</p>
+<p>Abgesehen von den unten beschriebenen Kaufdaten ist das die vollständige Liste. Wir erheben nicht deinen Namen, deine Fotos, deine Kontakte, die Werbe-Kennung deines Geräts oder irgendein Werbe- oder Marketingprofil, und wir verfolgen dich niemals über andere Apps oder Websites hinweg.</p>
 
 <h2>Dein Standort</h2>
 
 <p>Die App fragt den Standortzugriff ab, <strong>während du sie benutzt</strong>. Sie fragt nie den Standort im Hintergrund ab und kann nicht sehen, wo du bist, wenn die App geschlossen ist.</p>
 
-<p>Deine Koordinaten werden auf deinem Gerät im Speicher für zwei Dinge verwendet: um festzustellen, ob du nah genug an einer Station bist, um einzuchecken, und um den Kompass in der App auszurichten. <strong>Deine Koordinaten werden nie gespeichert und nie an uns gesendet.</strong> Beim Einchecken wird nur die Kennung der Station erfasst – zum Beispiel <code>roman-1</code> – nicht, wo du standest, und nicht, wann du irgendwo anders vorbeigekommen bist.</p>
-
-<p>Wir erstellen keinen Routenverlauf, verfolgen deine Bewegungen zwischen den Stationen nicht und haben keine Möglichkeit zu rekonstruieren, wo du gegangen bist.</p>
+<p>Deine Koordinaten werden auf deinem Gerät im Speicher für zwei Dinge verwendet: um festzustellen, ob du nah genug an einer Station bist, um einzuchecken, und um den Kompass in der App auszurichten. <strong>Deine Koordinaten werden nie gespeichert und nie an uns gesendet.</strong> Beim Einchecken erfassen wir die Kennung der Station (zum Beispiel <code>roman-1</code>) und den Zeitpunkt des Check-ins. Wir erfassen nicht, wo du standest, und auch nicht deine Bewegungen zwischen den Stationen. Die Check-ins selbst zeigen aber, welche Stationen du besucht hast und in welcher Reihenfolge.</p>
 
 <h2>Karten</h2>
 
@@ -155,9 +153,10 @@
 <h2>Wer sonst deine Daten sieht</h2>
 
 <ul>
-  <li><strong>Supabase</strong> – hostet die Datenbank und das Anmeldesystem, die deine Konto-Kennung, deine besuchten Stationen und deine E-Mail-Adresse in unserem Auftrag als Auftragsverarbeiter speichern.</li>
+  <li><strong>Supabase</strong> – hostet die Datenbank und das Anmeldesystem, die deine Konto-Kennung, deine besuchten Stationen, deine Nutzungsereignisse und deine E-Mail-Adresse in unserem Auftrag als Auftragsverarbeiter speichern.</li>
   <li><strong>Mapbox</strong> – liefert Kartendaten, wie oben beschrieben.</li>
   <li><strong>Apple und Google</strong> – die App-Stores, die die App verteilen und Käufe abwickeln (Apple auf iOS, Google Play auf Android).</li>
+  <li><strong>RevenueCat</strong> – prüft deine Käufe und stellt sie in unserem Auftrag wieder her. Es erhält deine Konto-Kennung und deine Kaufdaten aus dem App-Store, niemals deine Kartendaten.</li>
   <li><strong>Resend</strong> – stellt die Anmelde- und Bestätigungs-E-Mails zu, die wir dir senden.</li>
 </ul>
 
@@ -169,12 +168,12 @@
 
 <h2>Wie lange wir sie aufbewahren</h2>
 
-<p>Dein Fortschritt und dein Konto werden so lange aufbewahrt, wie du die App nutzt, damit du sie nicht verlierst. Wenn du dein Konto löschst, wird alles damit Verbundene sofort gelöscht – siehe unten. Wenn du nur die App löschst, ohne dein Konto zu löschen, kann der anonyme Datensatz auf unseren Servern verbleiben; schreib uns, und wir entfernen ihn.</p>
+<p>Dein Fortschritt und dein Konto werden so lange aufbewahrt, wie du die App nutzt, damit du sie nicht verlierst. Wenn du dein Konto löschst, wird alles damit Verbundene sofort gelöscht – siehe unten. Wenn du nur die App löschst, ohne dein Konto zu löschen, kann der anonyme Datensatz auf unseren Servern verbleiben; schreib uns, und wir entfernen ihn. Nutzungsereignisse werden automatisch gelöscht, sobald sie älter als 12 Monate sind (die Bereinigung läuft wöchentlich).</p>
 
 <h2>Alles löschen</h2>
 
 <div class="card">
-  <p>Du kannst dein Konto und alle zugehörigen Daten in der App im Profilbildschirm löschen. Das entfernt dein Konto, deine E-Mail-Adresse, falls verknüpft, und deinen gesamten Fortschrittsverlauf von unseren Servern und löscht den gespeicherten Fortschritt auf deinem Gerät. Es geschieht sofort und ist unumkehrbar.</p>
+  <p>Du kannst dein Konto und alle zugehörigen Daten in der App im Profilbildschirm löschen. Das entfernt dein Konto, deine E-Mail-Adresse, falls verknüpft, deinen gesamten Fortschrittsverlauf und deine Nutzungsereignisse von unseren Servern und löscht den gespeicherten Fortschritt auf deinem Gerät. Es geschieht sofort und ist unumkehrbar.</p>
   <p>Käufe werden vom App-Store über dein Store-Konto (deine Apple ID oder dein Google-Konto) verwahrt, nicht von uns, daher werden sie durch das Löschen deines Kontos nicht storniert – du kannst sie später mit „Käufe wiederherstellen“ wiederherstellen.</p>
 </div>
 
